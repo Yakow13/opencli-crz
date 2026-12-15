@@ -79,3 +79,4 @@ Write-Host ''
 Say 'CRZ ready. Try:'
 Write-Host '    opencli crz recent --limit 5'
 Write-Host '    opencli crz sync --since 2025-01-01   # local mirror for crz sql / crz entity'
+exit 0
